@@ -1,0 +1,85 @@
+<!-- Optional: Roboto from Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+.results-type { display: none !important; } .embed-nav { display: none !important; }
+  :root{
+    --bg: #f7f8fb;
+    --card: #f0f5fb;
+    --text: #111827;
+    --muted: #6b7280;
+    --border: #f0f5fb;
+    --primary: #f0f5fb;
+    --ring: rgba(37, 99, 235, .25);
+    --radius: 12px;
+  }
+
+  body {
+    font-family: Roboto, system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+    margin: 16px;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.4;
+  }
+
+  .row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+  }
+
+  label {
+    font-size: 12px;
+    color: var(--muted);
+    display: block;
+    margin-bottom: 6px;
+    letter-spacing: .2px;
+  }
+
+  select {
+    padding: 10px 12px;
+    min-width: 240px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    outline: none;
+    box-shadow: 0 1px 0 rgba(17, 24, 39, 0.03);
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+
+  select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px var(--ring);
+  }
+
+  .result {
+    margin-top: 14px;
+    padding: 14px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+  }
+
+  .kv {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 8px 12px;
+  }
+
+  .k {
+    color: var(--muted);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+  }
+
+  .v {
+    font-weight: 600;
+    color: var(--text);
+  }
+</style>
